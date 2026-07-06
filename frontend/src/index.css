@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --tsh-navy: #0f1729;
+  --tsh-navy-light: #1a2540;
+  --tsh-navy-lighter: #243054;
+  --tsh-accent: #6366f1;
+  --tsh-accent-hover: #818cf8;
+  --tsh-success: #22c55e;
+  --tsh-warning: #f59e0b;
+  --tsh-danger: #ef4444;
+  --tsh-text: #e2e8f0;
+  --tsh-text-dim: #94a3b8;
+  --tsh-border: #334155;
+  --tsh-surface: #1e293b;
+  --tsh-surface-hover: #273548;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  background: var(--tsh-navy);
+  color: var(--tsh-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--tsh-navy); }
+::-webkit-scrollbar-thumb { background: var(--tsh-border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--tsh-text-dim); }
+
+/* Toast animation */
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.toast-enter { animation: slideIn 0.3s ease-out; }
